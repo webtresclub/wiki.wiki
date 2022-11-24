@@ -21,6 +21,9 @@ Como a `@webkeeper`, `@tesorerx`, y `@soldadx de tqts` ya se los confía con pri
 ### ` @webkeeper`
  desarrolla o mantiene [nuestro website](https://webtres.club/)
 
+### ` @general counsel`
+boga. letrado y/o representante legal y/o ilegal de los intereses de la DAO
+
 ### ` @dueño de clarín`
  17% o más del paquete accionario
 
