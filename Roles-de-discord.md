@@ -13,13 +13,14 @@ Como a `@webkeeper`, `@tesorerx`, y `@soldadx de tqts` ya se los confía con pri
  trató de manotear un poco de poder
 
 ### ` @soldado de tqts`
- valiente camarada que puso trabajo y esfuerzo para enaltecer ~el partido~ la comunidad
+ valiente camarada que puso trabajo y esfuerzo para enaltecer ~el partido~ la comunidad.
+usualmente generando contenido, charlas, o el especial de la casa: ganando CTFs/hackathones 🏆
 
 ### ` @tesorerx`
- resguarda keys de la dao
+ resguarda keys o accesos de la dao (redes, plataformas, cuentas)
 
 ### ` @webkeeper`
- mantiene y/o administra nuestras redes, plataformas, cuentas
+ desarrolla o mantiene [nuestro website](https://webtres.club/)
 
 ### ` @dueño de clarín`
  17% o más del paquete accionario
