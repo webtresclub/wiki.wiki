@@ -19,7 +19,7 @@ fue kicked y volvió
  trató de manotear un poco de poder
 
 ### ` @soldado de tqts`
- valiente camarada que puso trabajo y esfuerzo para enaltecer el partido. eh, la comunidad.
+ valiente camarada que puso trabajo y esfuerzo para enaltecer ~el partido~ la comunidad.
 
 ### ` @tesorerx`
  resguarda keys de la dao
