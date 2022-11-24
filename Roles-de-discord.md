@@ -1,4 +1,10 @@
-# Roles de discord
+# Privilegios
+Como a `@webkeeper`, `@tesorerx`, y `@soldadx de tqts` ya se los confía con privilegios/representación de la comunidad, también se los puede confiar con los siguientes permisos en el server de Discord:
+
+- agregar eventos
+- eso, listo.
+
+# Roles
 
 ### `@uberlord`
  cryptobodhisattvas
@@ -20,9 +26,3 @@ fue kicked y volvió
 
 ### ` @webkeeper`
  mantiene y/o administra nuestras redes, plataformas, cuentas.
-
-# Privilegios
-como a `@webkeeper`, `@tesorerx`, y `@soldadx de tqts` ya se los confía con privilegios/representación de la comunidad, también se los puede confiar con los siguientes permisos en el server de Discord:
-
-- agregar eventos
-- eso, listo.
